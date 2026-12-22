@@ -53,15 +53,6 @@
       "notes": "",
       "id": 14,
       "jiraKey": "PRR-2"
-    },
-    {
-      "id": 998,
-      "title": "probe2",
-      "cat": "Technical",
-      "status": "Open",
-      "p": 1,
-      "i": 1,
-      "jiraKey": "PRR-2"
     }
   ]
 }
